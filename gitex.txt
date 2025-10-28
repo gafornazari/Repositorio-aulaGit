@@ -1,5 +1,6 @@
 adicionei uma linha nova
-segunda linha
-terceira linha
+segunda linha 
 
+terceira linha
+AQUI master
 adicionei a linha na branch 2

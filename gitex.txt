@@ -1,3 +1,2 @@
 adicionei uma linha nova
 segunda linha
-terceira linha 
